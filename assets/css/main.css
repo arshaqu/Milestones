@@ -2040,3 +2040,29 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+
+
+.phone-numbers {
+  display: flex;
+  flex-wrap: wrap;      /* allow numbers to wrap on small screens */
+  gap: 10px;            /* space between numbers */
+  justify-content: center; /* center on the screen */
+  padding: 10px 0;
+}
+
+.phone-numbers p {
+  margin: 0;            /* remove default p margin */
+  font-size: 16px;
+}
+
+/* Optional: smaller font on mobile */
+@media (max-width: 780px) {
+  .phone-numbers p {
+    font-size: 14px;
+    background-color: #f1f1f1; /* optional styling */
+    padding: 5px 10px;
+    border-radius: 5px;
+    flex: 1 1 100%;   /* full width on small screens */
+    text-align: center;
+  }
+}
