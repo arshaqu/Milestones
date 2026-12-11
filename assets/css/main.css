@@ -2072,3 +2072,30 @@ section,
     text-align: center;
   }
 }
+
+
+.phone-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.phone-numbers a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #666;
+  font-size: 15px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.phone-numbers a i {
+  color: var(--accent-color);
+  font-size: 14px;
+}
+
+.phone-numbers a:hover {
+  color: var(--accent-color);
+}
